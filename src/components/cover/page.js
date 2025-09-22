@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from "react";
+import { Link } from "react-router-dom";
 
 const UIDevAssignment = () => {
   const [isLoaded, setIsLoaded] = useState(false);
@@ -96,14 +97,14 @@ const UIDevAssignment = () => {
           style={{ transitionDelay: "200ms" }}
         >
           <div className="mb-8 sm:mb-12 lg:mb-16">
-            <a
-              href="/newpage"
+            <Link
+              to="/dashbright"
               className="inline-block bg-gradient-to-r from-yellow-400 to-orange-400 px-6 py-3 rounded-lg font-medium text-gray-900 text-sm sm:text-base tracking-wide transform transition-all duration-300 ease-out hover:scale-105 cursor-pointer group drop-shadow-[5px_10px_15px_rgba(128,128,128,0.85)]"
             >
               <span className="group-hover:tracking-wider transition-all duration-300">
                 ASSIGNMENT
               </span>
-            </a>
+            </Link>
           </div>
 
           <div className="space-y-4 sm:space-y-6 lg:space-y-8">
